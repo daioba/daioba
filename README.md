@@ -8,12 +8,12 @@ I also work on **reinforcement learning** for these models and on **test-time sc
 
 #### 📄 Selected Publications
 
+- **BCT:** Bayes-Consistent Tempering for Flow Language Models (**ICLR'27**) · [paper](https://arxiv.org/abs/2610.27641) · [project](https://daioba.github.io/bct) · [code](https://github.com/daioba/bct)
 - **DiSPO:** Diffusion-State Policy Optimization for Masked Diffusion Language Models (**NeurIPS'26**) · [paper](https://arxiv.org/abs/2602.06462) · [project](https://daioba.github.io/dispo)
 - **SureLock:** Stopping Computation for Converged Tokens in Masked Diffusion-LM Decoding (**ICLR'26**) · [paper](https://arxiv.org/abs/2602.06412) · [project](https://daioba.github.io/surelock)
 - Best-of-Infinity: Asymptotic Performance of Test-Time LLM Ensembling (**ICLR'26**) · [paper](https://arxiv.org/abs/2509.21091)
 - Aligning Tree-Search Policies with Fixed Token Budgets in Test-Time Scaling of LLMs (**ICML'26**) · [paper](https://arxiv.org/abs/2602.09574) · [code](https://github.com/Sora-Miyamoto/bg-mcts)
 - **SwaFlow:** A Fully Open Suite for Studying Riemannian Flow Language Models (preprint) · [paper](https://arxiv.org/abs/2611.38244) · [code](https://github.com/swallow-llm/swaflow-suite)
-- **BCT:** Bayes-Consistent Tempering for Flow Language Models (preprint) · [paper](https://arxiv.org/abs/2610.27641) · [code](https://github.com/daioba/bct)
 - Drifting Objectives for Refining Discrete Diffusion Language Models (NonAR-LM @ COLM'26) · [paper](https://arxiv.org/abs/2605.19470) · [project](https://daioba.github.io/tokendrift)
 
 Full list: [Google Scholar](https://scholar.google.com/citations?user=0HJ4NKsAAAAJ)
