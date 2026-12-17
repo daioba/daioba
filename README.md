@@ -8,7 +8,7 @@ I also work on **reinforcement learning** for these models and on **test-time sc
 
 #### 📄 Selected Publications
 
-- **BCT:** Bayes-Consistent Tempering for Flow Language Models (**ICLR'27**) · [paper](https://arxiv.org/abs/2610.27641) · [project](https://daioba.github.io/bct) · [code](https://github.com/daioba/bct)
+- **BCT:** Bayes-Consistent Tempering for Flow Language Models (**ICLR'27**) · [paper](https://arxiv.org/abs/2610.27641) · [project](https://daioba.github.io/bct) · [code](https://github.com/daioba/bct) · [model](https://huggingface.co/daisuk30ba/BCT)
 - **DiSPO:** Diffusion-State Policy Optimization for Masked Diffusion Language Models (**NeurIPS'26**) · [paper](https://arxiv.org/abs/2602.06462) · [project](https://daioba.github.io/dispo)
 - **SureLock:** Stopping Computation for Converged Tokens in Masked Diffusion-LM Decoding (**ICLR'26**) · [paper](https://arxiv.org/abs/2602.06412) · [project](https://daioba.github.io/surelock)
 - Best-of-Infinity: Asymptotic Performance of Test-Time LLM Ensembling (**ICLR'26**) · [paper](https://arxiv.org/abs/2509.21091)
