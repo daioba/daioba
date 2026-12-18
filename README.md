@@ -18,8 +18,9 @@ I also work on **reinforcement learning** for these models and on **test-time sc
 
 Full list: [Google Scholar](https://scholar.google.com/citations?user=0HJ4NKsAAAAJ)
 
-#### 🎤 Tutorial
+#### 🎤 Tutorials
 
+- **Diffusion Language Models: Foundations and Recent Advances** (invited tutorial at **NLP2027**, Mar 2027; title tentative) · [website](https://anlp.jp/nlp2027/#tutorial)
 - **Diffusion Language Models: Foundations and Frontiers of Non-Autoregressive Language Generation** (**AACL-IJCNLP 2026**, with Danushka Bollegala) · [website](https://dllm-aacl.github.io/)
 
 #### 🏗️ Models
